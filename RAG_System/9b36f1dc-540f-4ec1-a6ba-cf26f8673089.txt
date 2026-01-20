@@ -1,0 +1,8 @@
+Session ID: 9b36f1dc-540f-4ec1-a6ba-cf26f8673089
+Date & Time: 2025-03-10 18:25:27
+================================================================================
+────────────────────────────────────────────────────────────────────────────────
+User Query: If a project requires 100 cubic yards (76.4 m³) of shotcrete per day, how many strength test specimens must be taken per shift?
+Response: Based on section 1908.10.1 of the building code, for a project with a requirement of 100 cubic yards of shotcrete per day, at least two strength test specimens need to be taken per shift. This conclusion is based on the specification that a specimen must be taken not less than once each shift and not less than one for every 50 cubic yards of shotcrete. As the project uses 100 cubic yards of shotcrete, this necessitates at least two specimens per shift.
+────────────────────────────────────────────────────────────────────────────────
+
